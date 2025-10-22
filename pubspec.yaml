@@ -1,0 +1,34 @@
+name: fib_payments
+description: A Flutter plugin for integrating FIB (First Iraqi Bank) payment SDK. Supports payment creation, status checking, cancellation, and refunds with deep link redirects.
+version: 1.0.0
+homepage: https://github.com/diptoroy/fib_payments
+repository: https://github.com/diptoroy/fib_payments
+issue_tracker: https://github.com/diptoroy/fib_payments/issues
+documentation: https://github.com/diptoroy/fib_payments#readme
+
+environment:
+  sdk: '>=3.9.0 <4.0.0'
+  flutter: '>=3.19.0'
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.example.fib_payments
+        pluginClass: FibPaymentsPlugin
+      ios:
+        pluginClass: FibPaymentsPlugin
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+  plugin_platform_interface: ^2.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+example:
+  path: example
